@@ -7,7 +7,9 @@ public class Product : BaseEntity
 {
     [BsonElement("Name")]
     public string Name { get; set; }
+    [BsonElement("Summary")]
     public string Summary { get; set; }
+    [BsonElement("Description")]
     public string Description { get; set; }
     public string ImageFile { get; set; }
     public ProductBrand Brands { get; set; }
